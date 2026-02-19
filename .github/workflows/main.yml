@@ -1,0 +1,22 @@
+name: Surya Sekhar Nag
+
+on: 
+  push: 
+     branches: [ main]
+
+jobs:
+   demo:
+      runs-on: ubuntu-latest
+
+      steps:
+        - name: Greetings
+          run: echo "Hello From Surya"
+
+
+ 
+
+  
+
+
+
+
